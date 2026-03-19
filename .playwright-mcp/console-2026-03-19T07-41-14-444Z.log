@@ -1,0 +1,789 @@
+[    1027ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[    1334ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[    6719ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[    7118ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   10557ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-nile&metricNamespace=sdui&startTime=1773884484&endTime=1773906084:0
+[   10557ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.,Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.,Incorrect syntax (token ')') in scope of query statement. Expected: query start expression followed by sequence of time series operators (separated by '|' symbol).
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[   12487ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   13009ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   14618ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   18255ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   18649ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   22254ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-nile&metricNamespace=sdui&startTime=1773884496&endTime=1773906096:0
+[   22255ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.,Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.,Incorrect syntax (token ')') in scope of query statement. Expected: query start expression followed by sequence of time series operators (separated by '|' symbol).
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[   24022ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   29854ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   36079ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   41848ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   42371ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   47697ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   53402ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   59337ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   65086ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   65522ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   70980ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   77499ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   83790ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   84186ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   89559ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[   89921ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   91178ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   95354ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  101391ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  101865ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  107231ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  107636ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  112928ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  113403ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  118926ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  119295ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  120742ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  124743ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  129626ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-Member-Observability&metricNamespace=MemberObservabilityMetrics-CrashReporting&startTime=1773819803&endTime=1773906203:0
+[  129627ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"1m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  130363ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  136302ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  136752ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  138568ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  140619ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-Member-Observability&metricNamespace=MemberObservabilityMetrics-CrashReporting&startTime=1773819814&endTime=1773906214:0
+[  140620ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"1m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  142121ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  147762ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  148108ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  153592ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  159344ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  165982ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  166420ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  171753ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  172189ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  176801ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-Member-Observability&metricNamespace=MemberObservabilityMetrics-SiteSpeed&startTime=1773733450&endTime=1773906250:0
+[  176801ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"10m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  177520ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  177955ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  179302ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  181043ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  183448ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  183741ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  185236ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  188196ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-Member-Observability&metricNamespace=MemberObservabilityMetrics-SiteSpeed&startTime=1773733462&endTime=1773906262:0
+[  188197ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"10m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  189181ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  189554ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  191040ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  194949ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  195475ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  197128ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  198997ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-Member-Observability&metricNamespace=MemberObservabilityMetrics-SiteSpeed&startTime=1773733472&endTime=1773906272:0
+[  198998ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"10m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  199007ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  200826ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  201267ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  206601ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  212329ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  218075ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  223866ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  229702ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  230132ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  231897ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  234061ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  235644ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  241291ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  241724ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  247153ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  249215ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://observe.prod.linkedin.com/g/api/ds/query?ds_type=geneva-datasource&requestId=Q100:0
+[  252912ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  258674ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  259156ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  264445ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  264924ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  270096ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  270534ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  272091ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  276256ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  281980ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  282503ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  287753ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  288273ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  293513ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  299378ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  299806ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  305146ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  310925ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  316649ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  317107ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  322661ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  328408ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  334292ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  334726ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  336506ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  340203ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  340699ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  342043ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  344590ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  344591ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  346360ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  352013ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  352481ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  353113ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  353113ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  353807ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  357867ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  358307ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  359822ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  361451ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  361763ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  361763ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  363683ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  364999ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  364999ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  369537ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  370949ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  370949ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  375303ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  376411ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  376411ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  381425ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  382973ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  384216ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  384299ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  384299ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  386897ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  387208ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  388000ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  388000ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  392953ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  393204ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  393916ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  393917ms] [ERROR] Variable format value not found. Using glob format as fallback. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  395109ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-MP-Followfeed-Storage&metricNamespace=followfeed-storage&startTime=1771314468&endTime=1773906468:0
+[  395111ms] [ERROR] runRequest.catchError Error: Cannot apply operator '>' to operands of type 'Double' and 'String'.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  398491ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  398920ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  404217ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  406659ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-MP-Followfeed-Storage&metricNamespace=followfeed-storage&startTime=1771314480&endTime=1773906480:0
+[  406660ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token 'followfeed') in scope of time series declaration. Expected: enquoted monitoring account name.,Incorrect syntax (token 'followfeed') in scope of time series declaration. Expected: enquoted monitoring account name.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  410010ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  410441ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  414109ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  415976ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  416446ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  420097ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  421734ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  422208ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  423621ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  425635ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  425815ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  427606ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  428038ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  432452ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  433550ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  434024ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  436843ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  439471ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  443833ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  445242ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  445803ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  448763ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  454496ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  454996ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  456363ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  460239ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  460761ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  462404ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  464060ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  466238ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  470025ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  472074ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  475503ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  477847ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  480684ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/dimensionValues?TargetDimension=isNile:0
+[  480686ms] [ERROR] Error: Request failed: 500 
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708609
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:1550
+[  480719ms] Error: Request failed: 500 
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708609
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804)
+[  482038ms] [WARNING] ArrayVector is deprecated and will be removed in Grafana 11. Please use plain arrays for field.values. @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:0
+[  483832ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  484135ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  485929ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  489601ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  495398ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  495888ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  497710ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  501179ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  501655ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  507094ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  507529ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  509245ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  512854ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  518721ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  524360ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  524790ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  530493ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  536260ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  536521ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  542029ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  547682ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  553562ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  553932ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  559328ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  565096ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  565476ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  570971ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  571411ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  576841ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  582501ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  588250ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  594056ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  600048ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  605843ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  611589ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  612034ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  613574ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  617535ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  618048ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  623416ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  629209ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  629642ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  635258ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  635594ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  641117ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  641506ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  643213ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  647053ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  647409ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  652794ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  653174ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  658418ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  658942ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  664185ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  669979ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  670478ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  672171ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  675784ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  681778ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  682126ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  683629ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  687777ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  693445ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  699693ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  702496ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  705080ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  710850ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  711371ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  712949ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  716750ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  717197ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  722481ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  728400ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  728696ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  730246ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  734038ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  739979ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  740453ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  742060ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  745737ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  751514ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  751988ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  753560ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  757276ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  757753ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  759164ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  763169ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  768711ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  790604ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-MP-Sdc-Client-Cert&metricNamespace=sdc-client-cert&startTime=1773820444&endTime=1773906844:0
+[  790606ms] [ERROR] runRequest.catchError Error: Failed to process query. Please try again later or contact support if the issue persists. Query trace Id:{ba1632fb-96c7-58b2-144e-d5df58860c5d}
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  904392ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  904835ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  910077ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  915839ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  916367ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  918592ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903392&endTime=1773906992:0
+[  918594ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"2h"') in scope of 'zoom' operator. Expected: keyword 'by' followed by aggregation timespan.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  918599ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903392&endTime=1773906992:0
+[  918611ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903392&endTime=1773906992:0
+[  918652ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903392&endTime=1773906992:0
+[  921773ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  922134ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  927418ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  930000ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903403&endTime=1773907003:0
+[  930001ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"2h"') in scope of 'zoom' operator. Expected: keyword 'by' followed by aggregation timespan.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  930701ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903403&endTime=1773907003:0
+[  933145ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  933669ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  938931ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  942102ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903415&endTime=1773907015:0
+[  942103ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"2h"') in scope of 'zoom' operator. Expected: keyword 'by' followed by aggregation timespan.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  944755ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  945204ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  950479ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  950970ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  952269ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  956296ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  962066ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  962505ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  965329ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-INT-Generic-LTX1-13&metricNamespace=airflow&startTime=1773903438&endTime=1773907038:0
+[  965330ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"2h"') in scope of 'zoom' operator. Expected: keyword 'by' followed by aggregation timespan.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[  967850ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  973619ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  974060ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  975679ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  979398ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  979819ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  985132ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  990873ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  996688ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[  997128ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[  998477ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1000777ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1002644ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1008410ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1008888ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1014308ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1014652ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1016309ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1017869ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1020069ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1025944ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1031711ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1032233ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1033807ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1037572ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1043538ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1049411ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1049845ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1055308ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1055832ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1061258ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1061603ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1063176ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1067017ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1067366ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1072751ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1078401ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1078902ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1084288ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1084671ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1090022ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1090438ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1091776ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1095683ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1101447ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1103965ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820777&endTime=1773907177:0
+[ 1103967ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1104069ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820777&endTime=1773907177:0
+[ 1107215ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1107739ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1112983ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1113508ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1115078ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1115424ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820788&endTime=1773907188:0
+[ 1115426ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1117209ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1118858ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1124629ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1125053ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1126626ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1127315ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820800&endTime=1773907200:0
+[ 1127316ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1128569ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1130553ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1136341ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1136820ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1138181ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1138713ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820811&endTime=1773907211:0
+[ 1138714ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1142105ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1147878ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1148356ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1149685ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1150347ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820823&endTime=1773907223:0
+[ 1150347ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1153780ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1155500ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://observe.prod.linkedin.com/g/api/ds/query?ds_type=geneva-datasource&requestId=Q100:0
+[ 1159645ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1162065ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820835&endTime=1773907235:0
+[ 1162066ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1165296ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1171069ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1171489ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1173693ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773820846&endTime=1773907246:0
+[ 1173694ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1176834ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1182713ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1183070ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1184346ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1188686ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1194772ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1195019ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1200562ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1206310ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1206830ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1208411ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1212279ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1218007ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1218434ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1219937ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1221565ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1221855ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820893&endTime=1773907293:0
+[ 1221856ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1223757ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1229674ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1230145ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1232102ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820905&endTime=1773907305:0
+[ 1232103ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1235538ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1241434ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1243345ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820917&endTime=1773907317:0
+[ 1243347ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1247212ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1252997ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1253492ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1258792ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1259260ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1264582ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1270344ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1276185ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1282388ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1284008ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1284845ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1287873ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1290036ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820963&endTime=1773907363:0
+[ 1290037ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1290045ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820963&endTime=1773907363:0
+[ 1293487ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1299288ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1299708ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1302572ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820975&endTime=1773907375:0
+[ 1302573ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1305181ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1310965ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1311410ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1315206ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773820987&endTime=1773907387:0
+[ 1315207ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1316971ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1317263ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1318755ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1322698ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1328465ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1334411ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1338751ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773821010&endTime=1773907410:0
+[ 1338752ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1340383ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1340816ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1346290ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1348714ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773821022&endTime=1773907422:0
+[ 1348715ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1352075ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1352580ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1353912ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1358022ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1360615ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-GPU-Monitoring&metricNamespace=inference&startTime=1773821034&endTime=1773907434:0
+[ 1360616ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1363754ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1364200ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1369545ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1375313ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1375750ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1377565ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1381184ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1381663ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1383813ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821057&endTime=1773907457:0
+[ 1383814ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1383875ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821057&endTime=1773907457:0
+[ 1387487ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1392982ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1393477ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1395659ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821068&endTime=1773907468:0
+[ 1395659ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1398745ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1399244ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1401060ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1403160ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1404744ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1407720ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821081&endTime=1773907481:0
+[ 1407721ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1410385ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1410844ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1416309ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1419412ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821092&endTime=1773907492:0
+[ 1419413ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1422168ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1427975ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1428411ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1429895ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1430812ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821104&endTime=1773907504:0
+[ 1430813ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1433937ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1435942ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://observe.prod.linkedin.com/g/api/ds/query?ds_type=geneva-datasource&requestId=Q100:0
+[ 1439747ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1442579ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821115&endTime=1773907515:0
+[ 1442580ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1445557ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1451333ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1454154ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LinkedInK8sObservability&metricNamespace=kube-state-metrics&startTime=1773821127&endTime=1773907527:0
+[ 1454155ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"15m"') in scope of time series declaration. Expected: 'resolution' definition.
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
+[ 1457291ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1457553ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1459060ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1463202ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1463505ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1469051ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1474754ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1480624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1481034ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1486369ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1492171ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1497969ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1498396ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1499737ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1503863ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1504342ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1509640ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1515502ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1515941ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1517284ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1521445ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1527210ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1527694ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1533107ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1538814ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1544620ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1545061ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1546374ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1550547ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1550858ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1556400ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1556842ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1562297ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1568083ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1568589ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1573891ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1574356ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1575991ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1579956ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1585921ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1586413ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1591768ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1597608ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1598032ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1603490ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1609252ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1609729ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1615055ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1621037ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1621542ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1623427ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1626968ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1632836ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1633318ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1634892ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1638865ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1644606ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1650395ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1650901ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1656425ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1656913ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1662205ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1662681ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1667995ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1674007ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1674495ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1679849ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1685649ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1686090ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1691467ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1697322ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1697814ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1703331ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1709098ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1709466ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1714897ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1715391ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1716696ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1720881ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1726604ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1727034ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1732601ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1738249ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1744268ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1750089ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1750529ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1756175ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1756616ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1762153ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1767981ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1768419ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1773871ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1779874ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1780187ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1781541ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1783053ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1785700ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1791496ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1791934ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1797331ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1803471ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1803717ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1809299ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1809622ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1815231ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1815529ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1817344ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1818920ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1821044ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[ 1821301ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[ 1826700ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0

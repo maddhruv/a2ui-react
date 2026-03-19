@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "ultimate-ui": {
+      "source": "AbsolutelySkilled/AbsolutelySkilled",
+      "sourceType": "github",
+      "computedHash": "0ca6dd87ed30b99c0348c6b73f970c0c8e1a845135c1f7f6ab8dd4400abcc217"
+    }
+  }
+}

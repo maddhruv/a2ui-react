@@ -1,0 +1,178 @@
+import { SurfaceManager, DataStore, MessageProcessor } from './chunk-A3JZTWAK.mjs';
+import { isDynamic } from './chunk-Q4XC7ZOY.mjs';
+import { createContext, useRef, useCallback, useMemo, useContext, useSyncExternalStore } from 'react';
+import { jsx } from 'react/jsx-runtime';
+
+// src/react/component-registry.tsx
+function createRegistry(components) {
+  const registry = /* @__PURE__ */ new Map();
+  if (components) {
+    for (const [type, renderer] of Object.entries(components)) {
+      if (renderer) {
+        registry.set(type, renderer);
+      }
+    }
+  }
+  return registry;
+}
+var A2UIContext = createContext(null);
+function A2UIProvider({
+  children,
+  onAction,
+  registryOverrides
+}) {
+  const surfaceManagerRef = useRef(new SurfaceManager());
+  const dataStoreRef = useRef(new DataStore());
+  const processorRef = useRef(
+    new MessageProcessor(surfaceManagerRef.current, dataStoreRef.current)
+  );
+  const registryRef = useRef(createRegistry(registryOverrides));
+  const dispatchAction = useCallback(
+    async (event) => {
+      if (!onAction) return;
+      const response = await onAction(event);
+      if (response instanceof Response) {
+        await processorRef.current.processStream(response);
+      }
+    },
+    [onAction]
+  );
+  const connect = useCallback(async (url, options) => {
+    const response = await fetch(url, options);
+    await processorRef.current.processStream(response);
+  }, []);
+  const processMessages = useCallback((messages) => {
+    processorRef.current.processAll(messages);
+  }, []);
+  const value = useMemo(
+    () => ({
+      surfaceManager: surfaceManagerRef.current,
+      dataStore: dataStoreRef.current,
+      processor: processorRef.current,
+      registry: registryRef.current,
+      dispatchAction,
+      connect,
+      processMessages
+    }),
+    [dispatchAction, connect, processMessages]
+  );
+  return /* @__PURE__ */ jsx(A2UIContext.Provider, { value, children });
+}
+function useA2UIContext() {
+  const context = useContext(A2UIContext);
+  if (!context) {
+    throw new Error("useA2UIContext must be used within an A2UIProvider");
+  }
+  return context;
+}
+function useA2UI() {
+  const { surfaceManager, connect, processMessages, dispatchAction } = useA2UIContext();
+  useSyncExternalStore(
+    (cb) => surfaceManager.subscribe(cb),
+    () => surfaceManager.getSnapshot(),
+    () => surfaceManager.getSnapshot()
+  );
+  return {
+    surfaceIds: surfaceManager.getSurfaceIds(),
+    connect,
+    processMessages,
+    dispatchAction
+  };
+}
+function useSurface(surfaceId) {
+  var _a;
+  const { surfaceManager } = useA2UIContext();
+  useSyncExternalStore(
+    (cb) => surfaceManager.subscribe(cb),
+    () => surfaceManager.getSnapshot(),
+    () => surfaceManager.getSnapshot()
+  );
+  const surface = surfaceManager.getSurface(surfaceId);
+  return {
+    exists: !!surface,
+    roots: (_a = surface == null ? void 0 : surface.roots) != null ? _a : [],
+    getComponent: (id) => surfaceManager.getComponent(surfaceId, id),
+    theme: surface == null ? void 0 : surface.theme
+  };
+}
+function useDataBinding(surfaceId, binding) {
+  const { dataStore } = useA2UIContext();
+  useSyncExternalStore(
+    (cb) => dataStore.subscribe(cb),
+    () => dataStore.getSnapshot(),
+    () => dataStore.getSnapshot()
+  );
+  const value = dataStore.resolve(surfaceId, binding);
+  const setValue = useCallback(
+    (newValue) => {
+      if (isDynamic(binding)) {
+        dataStore.applyUpdate(surfaceId, binding.path, newValue);
+      }
+    },
+    [dataStore, surfaceId, binding]
+  );
+  return [value, setValue];
+}
+function useAction(surfaceId) {
+  const { dataStore, dispatchAction } = useA2UIContext();
+  const dispatch = useCallback(
+    (action) => {
+      const resolvedContext = {};
+      if (action.event.context) {
+        for (const [key, binding] of Object.entries(action.event.context)) {
+          if (isDynamic(binding)) {
+            resolvedContext[key] = dataStore.getValue(
+              surfaceId,
+              binding.path
+            );
+          } else {
+            resolvedContext[key] = binding;
+          }
+        }
+      }
+      const resolved = {
+        name: action.event.name,
+        surfaceId,
+        context: resolvedContext
+      };
+      dispatchAction(resolved);
+    },
+    [dataStore, surfaceId, dispatchAction]
+  );
+  return { dispatch };
+}
+function A2UIComponentRenderer({
+  componentId,
+  surfaceId
+}) {
+  const { registry } = useA2UIContext();
+  const { getComponent } = useSurface(surfaceId);
+  const component = getComponent(componentId);
+  if (!component) return null;
+  const Renderer = registry.get(component.component);
+  if (!Renderer) {
+    if (process.env.NODE_ENV === "development") {
+      console.warn(
+        `[a2ui-kit] No renderer registered for component type: "${component.component}". Provide it via registryOverrides on A2UIProvider.`
+      );
+    }
+    return null;
+  }
+  return /* @__PURE__ */ jsx(Renderer, { component, surfaceId });
+}
+function A2UISurface({ surfaceId, className }) {
+  const { exists, roots } = useSurface(surfaceId);
+  if (!exists) {
+    return null;
+  }
+  return /* @__PURE__ */ jsx("div", { className, "data-surface-id": surfaceId, children: roots.map((rootId) => /* @__PURE__ */ jsx(
+    A2UIComponentRenderer,
+    {
+      componentId: rootId,
+      surfaceId
+    },
+    rootId
+  )) });
+}
+
+export { A2UIComponentRenderer, A2UIProvider, A2UISurface, createRegistry, useA2UI, useA2UIContext, useAction, useDataBinding, useSurface };

@@ -1,0 +1,81 @@
+{
+  "name": "a2ui-kit",
+  "version": "0.1.0",
+  "description": "Headless React renderer and Zod schemas for Google's A2UI protocol",
+  "license": "MIT",
+  "author": "Dhruv Jain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maddhruv/a2ui-react",
+    "directory": "packages/a2ui-kit"
+  },
+  "keywords": [
+    "a2ui",
+    "agent-to-user-interface",
+    "react",
+    "zod",
+    "ai",
+    "agent",
+    "declarative-ui",
+    "headless",
+    "google"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./schema": {
+      "types": "./dist/schema.d.ts",
+      "import": "./dist/schema.mjs",
+      "require": "./dist/schema.cjs"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.mjs",
+      "require": "./dist/core.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.mjs",
+      "require": "./dist/react.cjs"
+    },
+    "./stream": {
+      "types": "./dist/stream.d.ts",
+      "import": "./dist/stream.mjs",
+      "require": "./dist/stream.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run --config vitest.config.ts",
+    "test:watch": "vitest --config vitest.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "zod": ">=3.20"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "volta": {
+    "node": "24.14.0"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "@types/react": "^19",
+    "tsup": "^8.0.0",
+    "typescript": "^5",
+    "vitest": "^4.1.0",
+    "zod": "^3.24.0"
+  }
+}

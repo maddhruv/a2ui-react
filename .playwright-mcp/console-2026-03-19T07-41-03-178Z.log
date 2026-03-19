@@ -1,0 +1,11 @@
+[     350ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[     786ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[    6452ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://observe.prod.linkedin.com/g/api/recording-rules/writer:0
+[    6846ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[    8107ms] [ERROR] WebSocket connection to 'wss://observe.prod.linkedin.com/g/api/live/ws' failed:  @ https://observe.prod.linkedin.com/g/public/build/1904.5c277fe3f3557ff7d559.js:291
+[   10122ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://metric-server-mdm.corp.linkedin.com/api/v3/kqlm?monitoringAccount=LNKD-PROD-nile&metricNamespace=sdui&startTime=1773884472&endTime=1773906072:0
+[   10123ms] [ERROR] runRequest.catchError Error: Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.,Incorrect syntax (token '"5m"') in scope of time series declaration. Expected: 'resolution' definition.,Incorrect syntax (token ')') in scope of query statement. Expected: query start expression followed by sequence of time series operators (separated by '|' symbol).
+    at https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3708580
+    at Generator.next (<anonymous>)
+    at yi (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705601)
+    at r (https://observe.prod.linkedin.com/g/public/plugins/com-linkedin-plugin-datasource-otel/module.js?_cache=0.0.54:3:3705804) @ https://observe.prod.linkedin.com/g/public/build/5718.84b42b7749fe6cf7e4ac.js:300
