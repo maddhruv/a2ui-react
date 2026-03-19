@@ -1,3 +1,13 @@
+```
+        ___    ____  __  ______   __ __ _ __
+       /   |  /__ / / / / /  _/  / //_/(_) /_
+      / /| | / __/ / / / // /   / ,<  / / __/
+     / ___ |/ /__ / /_/ // /   / /| |/ / /_
+    /_/  |_|\___/ \____/___/  /_/ |_/_/\__/
+
+    Headless A2UI for React - Zod-first, tree-shakeable
+```
+
 # A2UI React
 
 A React renderer for [Google's A2UI (Agent-to-User Interface) protocol](https://github.com/google/a2ui) - enabling AI agents to generate rich, interactive UIs through declarative JSON.
